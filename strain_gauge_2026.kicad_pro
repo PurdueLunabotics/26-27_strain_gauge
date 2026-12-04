@@ -211,7 +211,6 @@
       ],
       "track_widths": [
         0.0,
-        0.4,
         0.5
       ],
       "tuning_pattern_settings": {
@@ -542,7 +541,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../Strain_Gauge_Amp_Gerb_12_4/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -677,7 +676,7 @@
         "uuid": "5a10e1a7-6a1b-4f11-a3d3-893ec92bfd42"
       }
     ],
-    "used_designators": "R1-26,#FLG1-6,J1-5,#PWR1-40,L1-2,C1-16,H1-4,JP1-2,Q1-2,Rgauge2,SW1,U1-2",
+    "used_designators": "J1-5,#FLG1-6,R1-26,#PWR1-40,L1-2,C1-16,JP1-2,Q1-2,Rgauge2,SW1,U1-2",
     "variants": []
   },
   "sheets": [
